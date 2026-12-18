@@ -1,0 +1,13 @@
+# Data faylları repozitoriyaya yüklənmir
+data/
+output/
+*.csv
+*.parquet
+*.jsonl
+
+# Mühit
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,4 @@
+pandas
+pyarrow
+duckdb
+psutil; sys_platform == "win32"
